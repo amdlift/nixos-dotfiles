@@ -63,6 +63,7 @@
 
         unstable.kdePackages.plasma-bigscreen
         unstable.lightcraft
+        unstable.opencode
         unstable.photocraft
       ];
 

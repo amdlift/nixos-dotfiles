@@ -298,6 +298,11 @@
           "animation_type_open:zoom,layer_name:rofi"
           "animation_type_close:zoom,layer_name:rofi"
         ];
+
+        monitorrule = [
+          "name:^eDP-2$,width:1920,height:1080,refresh:144.001999,x:0,y:0,scale:1,vrr:0,rr:0"
+          "name:^HDMI-A-1$,width:3840,height:2160,refresh:30,x:1920,y:0,scale:2,vrr:0,rr:0"
+        ];
       };
     };
   };
