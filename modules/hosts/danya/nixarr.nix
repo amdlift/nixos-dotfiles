@@ -40,6 +40,12 @@
           openFirewall = true;
         };
 
+        shelfmark = {
+          enable = true;
+          host = "0.0.0.0";
+          openFirewall = true;
+        };
+
         exporters.enable = true;
 
         qbittorrent = {
