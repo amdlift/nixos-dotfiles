@@ -68,7 +68,6 @@
 
         prowlarr = {
           enable = true;
-          vpn.enable = true;
           openFirewall = true;
           settings-sync = {
             enable-nixarr-apps = true;
