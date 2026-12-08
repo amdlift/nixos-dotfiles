@@ -17,6 +17,7 @@
       danya._.calibre
       danya._.home-assistant
       danya._.immich
+      danya._.k3s
       danya._.minecraft-server
       danya._.nixarr
       danya._.opengym
