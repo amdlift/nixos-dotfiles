@@ -225,7 +225,7 @@
           extraPackages = ps: [ ps.psycopg2 ];
 
           customComponents = [ pkgs.unstable.home-assistant-custom-components.tuya_local ];
-          customLovelaceModules = [ pkgs.unstable.home-assistant-custom-lovelace-modules.card-mod ];
+          customLovelaceModules = [ pkgs.unstable.home-assistant-custom-lovelace-modules.uix ];
 
           config = {
             # https://www.home-assistant.io/integrations/default_config/
