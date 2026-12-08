@@ -65,6 +65,7 @@
         unstable.lightcraft
         unstable.opencode
         unstable.photocraft
+        unstable.solidcraft
       ];
 
       nixpkgs.config.permittedInsecurePackages = [
