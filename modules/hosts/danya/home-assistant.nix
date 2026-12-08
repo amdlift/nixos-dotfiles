@@ -224,7 +224,7 @@
 
           extraPackages = ps: [ ps.psycopg2 ];
 
-          customComponents = [ 
+          customComponents = [
             pkgs.unstable.home-assistant-custom-components.tuya_local
             pkgs.unstable.home-assistant-custom-components.uix
           ];
