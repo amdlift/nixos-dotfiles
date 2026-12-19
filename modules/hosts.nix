@@ -13,6 +13,11 @@
     users.aaron = { };
   };
 
+  den.hosts.aarch64-linux.rosen = {
+    roles = [ "server" ];
+    users.aaron = { };
+  };
+
   # define an standalone home-manager for tux
   # den.homes.x86_64-linux.tux = { };
 
