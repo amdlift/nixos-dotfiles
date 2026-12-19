@@ -47,6 +47,7 @@
         gh
         glab
         grim
+        heroic
         jq
         logseq
         ollama-cuda
