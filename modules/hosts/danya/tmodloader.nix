@@ -37,6 +37,7 @@
 
           mods = {
             magicStorage.workshopId = 2563309347;
+            absoluteAquarian.workshopId = 2908170107;
             fargosSouls.workshopId = 2815540735;
             fargosMusic.workshopId = 2782337219;
             fargosMutant.workshopId = 2570931073;
