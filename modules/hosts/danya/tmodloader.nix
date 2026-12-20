@@ -1,9 +1,16 @@
-{ inputs, ... }: {
+{ den, inputs, ... }: {
   flake-file.inputs = {
     tmodloader-nix.url = "github:amdlift/tmodloader-nix";
   };
 
   den.aspects.danya._.tmodloader = {
+
+    includes = [
+      (den._.unfree [
+        "steamcmd"
+      ])
+    ];
+
     nixos = {
       imports = [
         inputs.tmodloader-nix.nixosModules.default
