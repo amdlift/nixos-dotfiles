@@ -908,11 +908,11 @@
         "nixpkgs": "nixpkgs_5"
       },
       "locked": {
-        "lastModified": 1797727046,
-        "narHash": "sha256-jnCGkGuBHCFMhY5StVDU7SeQm4DxlEyaoZgqgWwD6Uk=",
+        "lastModified": 1797739818,
+        "narHash": "sha256-5XlcuNUuxvjGpRYkRZ124Of5EwBh6+yGMSVX4szFI2w=",
         "owner": "amdlift",
         "repo": "tmodloader-nix",
-        "rev": "e67cd9c128d3fba4beddd0317e20a7abddf1e85d",
+        "rev": "70fbea68c99768327a23af25d9ab70218fe398e9",
         "type": "github"
       },
       "original": {
