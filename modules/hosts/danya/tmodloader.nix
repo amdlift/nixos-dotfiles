@@ -8,6 +8,7 @@
     includes = [
       (den._.unfree [
         "steamcmd"
+        "steam-unwrapped"
       ])
     ];
 
