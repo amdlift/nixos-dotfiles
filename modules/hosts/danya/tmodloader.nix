@@ -33,7 +33,7 @@
             fargosMusic.workshopId = 2782337219;
             fargosMutant.workshopId = 2570931073;
             daybreak.workshopId = 3478363753;
-            fargosBestOfBothWorlds = 2802867430;
+            fargosBestOfBothWorlds.workshopId = 2802867430;
           };
         };
       };
