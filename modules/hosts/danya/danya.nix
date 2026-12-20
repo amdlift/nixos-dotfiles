@@ -21,6 +21,7 @@
       danya._.nixarr
       danya._.opengym
       danya._.tasterr
+      danya._.tmodloader
       danya._.zfs
 
       (den._.unfree [

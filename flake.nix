@@ -39,6 +39,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
       url = "github:nix-community/stylix/release-26.05";
     };
+    tmodloader-nix.url = "github:amdlift/tmodloader-nix";
     treefmt-nix = {
       inputs.nixpkgs.follows = "nixpkgs";
       url = "github:numtide/treefmt-nix";

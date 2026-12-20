@@ -634,6 +634,22 @@
     },
     "nixpkgs_5": {
       "locked": {
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_6": {
+      "locked": {
         "lastModified": 1790689126,
         "narHash": "sha256-ilerN1WLSvF+HMjziC/Wv99J5y02maDH+6hZPwsORKg=",
         "owner": "nixos",
@@ -715,6 +731,7 @@
         "nixpkgs-unstable": "nixpkgs-unstable",
         "nvf": "nvf",
         "stylix": "stylix",
+        "tmodloader-nix": "tmodloader-nix",
         "treefmt-nix": "treefmt-nix_3",
         "waybar": "waybar",
         "zen-browser": "zen-browser"
@@ -886,6 +903,24 @@
         "type": "github"
       }
     },
+    "tmodloader-nix": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_5"
+      },
+      "locked": {
+        "lastModified": 1797727046,
+        "narHash": "sha256-jnCGkGuBHCFMhY5StVDU7SeQm4DxlEyaoZgqgWwD6Uk=",
+        "owner": "amdlift",
+        "repo": "tmodloader-nix",
+        "rev": "e67cd9c128d3fba4beddd0317e20a7abddf1e85d",
+        "type": "github"
+      },
+      "original": {
+        "owner": "amdlift",
+        "repo": "tmodloader-nix",
+        "type": "github"
+      }
+    },
     "treefmt-nix": {
       "inputs": {
         "nixpkgs": [
@@ -1008,7 +1043,7 @@
     "zen-browser": {
       "inputs": {
         "home-manager": "home-manager_3",
-        "nixpkgs": "nixpkgs_5"
+        "nixpkgs": "nixpkgs_6"
       },
       "locked": {
         "lastModified": 1790940304,
