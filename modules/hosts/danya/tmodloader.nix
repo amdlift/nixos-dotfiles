@@ -43,6 +43,7 @@
             fargosMutant.workshopId = 2570931073;
             daybreak.workshopId = 3478363753;
             fargosBestOfBothWorlds.workshopId = 2802867430;
+            oreExcavator.workshopId = 2565639705;
           };
         };
       };
